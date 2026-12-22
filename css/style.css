@@ -13,6 +13,8 @@ h1{font-size:clamp(34px,5vw,46px);margin:0 0 12px}
 h2{font-size:28px;margin:0 0 16px}
 h3{font-size:22px;margin:0 0 8px}
 p{margin:0 0 18px}
+p,dd,.pubs span,.pubs strong{text-wrap:pretty}
+figcaption{text-wrap:balance}
 a{color:var(--red);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
@@ -40,25 +42,27 @@ main{flex:1;padding-top:48px;padding-bottom:80px}
 figcaption{margin-top:12px;font-size:15px;line-height:1.45;color:var(--soft)}
 @media(prefers-color-scheme:dark){.themes figure img{filter:brightness(1.45)}}
 
-/* dates or years on the left, text on the right: CV and publications */
-.block{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 32px;padding:32px 0 20px;border-top:1px solid var(--line)}
-.block h2{grid-column:1/-1;margin-bottom:16px}
-.block dl{display:contents}
+/* section title, then dates or years, then text: CV and publications */
+.block{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px 48px;padding:36px 0 24px;border-top:1px solid var(--line)}
+.block h2{font-size:23px;margin:0}
+.block dl{display:grid;grid-template-columns:160px minmax(0,1fr);gap:0 24px;margin:0}
 dt{color:var(--soft);font-variant-numeric:tabular-nums;margin-bottom:12px}
-dd{margin:0 0 12px;max-width:68ch}
+dd{margin:0 0 12px}
 .pubs dd{margin-bottom:24px}
 .pubs strong{display:block;font-weight:600;font-size:19px;line-height:1.4}
+.pubs strong a{color:var(--ink);text-decoration-color:var(--line)}
+.pubs strong a:hover{color:var(--red);text-decoration-color:currentColor}
+.pubs b{font-weight:600}
 .pubs span{display:block}
 h1+.block,.lead+.block{margin-top:40px}
 
-.topic{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px 48px;padding:40px 0 22px;border-top:1px solid var(--line)}
-.topic h2{font-size:25px;margin:0}
+.topic{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px 48px;padding:40px 0 22px;border-top:1px solid var(--line)}
+.topic h2{font-size:23px;margin:0}
 .topic h2+p{margin-top:12px}
 .topic>div{max-width:68ch}
 .lead+.topic{margin-top:48px}
-.topic figure{margin:12px 0 18px}
+.topic figure{margin:12px 0 18px;max-width:540px}
 .topic figure img{border-radius:4px}
-.topic figure img[src*="wake"],.topic figure img[src*="spectroscopy"]{width:460px}
 .topic .more{font-size:16px}
 
 footer{border-top:1px solid var(--line);padding:32px 0;font-size:16px;line-height:1.5}
@@ -71,10 +75,10 @@ main{padding-top:24px;padding-bottom:56px}
 .hero img{width:210px;order:-1}
 .themes{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:56px;padding-top:40px}
 .themes figure{max-width:380px}
-.topic{grid-template-columns:minmax(0,1fr)}
+.topic,.block{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:600px){
-.block{grid-template-columns:minmax(0,1fr)}
+.block dl{grid-template-columns:minmax(0,1fr)}
 dt{margin-bottom:0;font-size:16px}
 nav{gap:0 20px}
 }
