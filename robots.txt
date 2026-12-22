@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://richbrito.github.io/sitemap.xml
