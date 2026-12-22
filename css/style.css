@@ -58,7 +58,8 @@ h1+.block,.lead+.block{margin-top:40px}
 .lead+.topic{margin-top:48px}
 .topic figure{margin:12px 0 18px}
 .topic figure img{border-radius:4px}
-.topic .cover{width:170px}
+.topic figure img[src*="wake"],.topic figure img[src*="spectroscopy"]{width:460px}
+.topic .more{font-size:16px}
 
 footer{border-top:1px solid var(--line);padding:32px 0;font-size:16px;line-height:1.5}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 48px}
